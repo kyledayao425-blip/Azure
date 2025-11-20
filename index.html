@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeaponCart</title>
+  <link rel="stylesheet" href="design.css" />
+</head>
+
+<body>
+  <div class="main-container">
+
+    <!-- HEADER -->
+    <header>
+      <div class="top-bar">
+        <div class="search-box">
+          <div class="circle"></div>
+          <input type="text" placeholder="Search your favorite game..." />
+        </div>
+
+        <!-- Buttons: WeaponCart + ViewCart + Items (LINKED) -->
+        <div class="buttons">
+          <button class="store-name weaponcart" id="weaponCartBtn">WeaponCart</button>
+
+          <!-- ✅ Functional Links -->
+          <a href="/Pages/Viewcart.html" class="store-name viewcart">ViewCart</a>
+          <a href="/Pages/items.html" class="store-name items">Items</a>
+        </div>
+
+        <!-- Cart dropdown -->
+        <div class="cart-dropdown">
+          <div class="cart-items"></div>
+          <div class="cart-total">
+            Total: $<span id="cart-total">0.00</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner-section">
+      <div class="banner-left">
+        <img src="/Picture/Takken.gif" alt="banner">
+      </div>
+
+      <div class="banner-right">
+        <div class="right-top">
+          <img src="/Picture/the last of us.jpg" alt="Banner Right Top" />
+          <div class="banner-text small-text">🔥 Trending Now</div>
+        </div>
+        <div class="right-bottom">
+          <div class="small"><img src="/Picture/moros protocol.webp" alt="Small 1" /></div>
+          <div class="small"><img src="/Picture/helldiver 2.jpg" alt="Small 2" /></div>
+        </div>
+      </div>
+    </section>
+
+   
+
+    <!-- FEATURED BOX -->
+    <section class="wide-featured">
+      <img src="/Picture/DragonAgeVeilguarBanner.jpg" alt="Featured" />
+      <div class="overlay-text">Featured This Week</div>
+    </section>
+
+    <!-- HOTS -->
+    <section class="hots">
+      <h2>🔥 Hot Games This Month</h2>
+      <div class="row">
+        <div class="box big">
+          <img src="/Picture/metal eden.jpg" alt="Hot Game 1" />
+          <button>Add to Cart</button>
+        </div>
+        <div class="box">
+          <img src="/Picture/dune.avif" alt="Hot Game 2" />
+          <button>Add to Cart</button>
+        </div>
+        <div class="box">
+          <img src="/Picture/greenfall.jpg" alt="Hot Game 3" />
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <div class="row">
+        <div class="long-box">
+          <img src="/Picture/nostalgaia.jpg" alt="Hot Game 4" />
+          <button>Add to Cart</button>
+        </div>
+        <div class="long-box">
+          <img src="/Picture/dying light.png" alt="Hot Game 5" />
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOTA ITEMS -->
+    <section class="dota">
+      <h2>⚔️ Dota 2 Items (Most Visit)</h2>
+      <div class="row">
+        <div class="box">
+          <img src="/Picture/dota 2 treasure immortal.png" alt="Item 1" />
+          <button>Add to Cart</button>
+        </div>
+        <div class="box">
+          <img src="/Picture/dota 2 treasure.jpg" alt="Item 2" />
+          <button>Add to Cart</button>
+        </div>
+        <div class="box">
+          <img src="/Picture/immortal treasure.jpeg" alt="Item 3" />
+          <button>Add to Cart</button>
+        </div>
+        <div class="box">
+          <img src="/Picture/arcana razor.png" alt="Item 4" />
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECOMMENDED SECTION -->
+    <section class="recommended">
+      <h2>⭐ Recommended for You</h2>
+      <div class="grid">
+        <div class="rec-box">
+          <img src="/Picture/recommended 1.png" alt="Recommended 1" />
+          <div class="rec-info">
+            <h3>Winter Treasure 3</h3>
+            <p>$21.11</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+        <div class="rec-box">
+          <img src="/Picture/death stranding.jpg" alt="Recommended 2" />
+          <div class="rec-info">
+            <h3>Death Stranding</h3>
+            <p>$49.99</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+        <div class="rec-box">
+          <img src="/Picture/little nightmares 2.jpg" alt="Recommended 3" />
+          <div class="rec-info">
+            <h3>Little Nightmares 2</h3>
+            <p>$34.99</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+        <div class="rec-box">
+          <img src="/Picture/mace of qeons.png" alt="Recommended 4" />
+          <div class="rec-info">
+            <h3>Mace of Aeons</h3>
+            <p>$89.99</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+        <div class="rec-box">
+          <img src="/Picture/nba.webp" alt="Recommended 5" />
+          <div class="rec-info">
+            <h3>NBA 2K25</h3>
+            <p>$39.99</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+        <div class="rec-box">
+          <img src="/Picture/Split fiction.webp" alt="Recommended 6" />
+          <div class="rec-info">
+            <h3>Split Fiction</h3>
+            <p>$25.99</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+        <div class="rec-box">
+          <img src="/Picture/valorant.avif" alt="Recommended 7" />
+          <div class="rec-info">
+            <h3>GreenSplash Vortex</h3>
+            <p>$79.99</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+        <div class="rec-box">
+          <img src="/Picture/aspirant.webp" alt="Recommended 8" />
+          <div class="rec-info">
+            <h3>Aspirant Pack</h3>
+            <p>$89.99</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADS SECTION -->
+    <section class="ads-section">
+      <h2>📢 Special Ads</h2>
+      <div class="ads-grid">
+        <div class="ad-box"><img src="/Picture/ps5.jpg" alt="Ad 1" /></div>
+        <div class="ad-box"><img src="/Picture/t5.png" alt="Ad 2" /></div>
+        <div class="ad-box"><img src="/Picture/genshin.jpg" alt="Ad 3" /></div>
+        <div class="ad-box"><img src="/Picture/bg.gif" alt="Ad 4" /></div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 WeaponCart | All rights reserved.</p>
+    </footer>
+
+    <script src="functions.js"></script>
+  </div>
+</body>
+
+</html> 

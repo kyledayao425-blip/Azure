@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Cart - WeaponCart</title>
+  <link rel="stylesheet" href="viewcart.css">
+</head>
+<body>
+  <div class="main-container">
+
+    <!-- ⚡ TOP BANNER -->
+    <div class="banner">
+      <img src="../Picture/Xbox.gif" alt="Banner">
+      <div class="banner-content">
+        <h1>Your Cart</h1>
+        <p>Track, manage, and prepare for your ultimate loot.</p>
+      </div>
+    </div>
+
+    <!-- 🌠 FEATURED SECTION -->
+    <section class="showcase-section">
+      <div class="showcase-box">
+        <img src="../Picture/Pheonix.gif" alt="Titan Devour">
+        <div class="showcase-overlay"></div>
+        <div class="showcase-text">
+          <h2>Titan Devour</h2>
+          <p>2026’s top adventure game is coming soon.</p>
+        </div>
+      </div>
+
+      <div class="showcase-box">
+        <img src="../Picture/Hd.gif" alt="Shadow Blade Adventure">
+        <div class="showcase-overlay"></div>
+        <div class="showcase-text">
+          <h2>Shadow Blade Adventure</h2>
+          <p>Unleash your inner assassin.</p>
+        </div>
+      </div>
+
+      <div class="showcase-box">
+        <img src="../Picture/ps5x.gif" alt="Amazing Spider-Man 4">
+        <div class="showcase-overlay"></div>
+        <div class="showcase-text">
+          <h2>Amazing Spider-Man 4</h2>
+          <p>The legend swings back in 4K action.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🛒 CART HEADER -->
+    <header class="cart-header">
+      <button class="back-button" onclick="goBack()">← Back</button>
+      <h2>Your Cart Items [3]</h2>
+    </header>
+
+    <!-- 💼 CART ITEMS -->
+    <section class="cart-section">
+      <div class="cart-item">
+        <img src="../Picture/span-and-sorrow.png" alt="Span and Sorrow" class="item-image">
+        <div class="item-details">
+          <h3>Span and Sorrow</h3>
+          <p class="item-sub">Valve Dota 2 Immortal</p>
+          <p class="creator">Created by: Valve</p>
+          <p class="item-desc">A rare immortal crafted for Dota champions, glowing with divine energy.</p>
+        </div>
+        <div class="item-controls">
+          <span class="item-price">$4.99</span>
+          <div class="item-quantity">
+            <button class="qty-btn">−</button>
+            <input type="number" value="1" min="1">
+            <button class="qty-btn">+</button>
+          </div>
+          <span class="item-total">$4.99</span>
+          <button class="remove-btn">✕</button>
+        </div>
+      </div>
+
+      <div class="cart-item">
+        <img src="../Picture/crimson-edge.png" alt="Crimson Edge" class="item-image">
+        <div class="item-details">
+          <h3>Crimson Edge</h3>
+          <p class="item-sub">Legendary Blade</p>
+          <p class="creator">Created by: Arcane Forge</p>
+          <p class="item-desc">Forged in the Abyss, this sword channels the energy of forgotten gods.</p>
+        </div>
+        <div class="item-controls">
+          <span class="item-price">$7.50</span>
+          <div class="item-quantity">
+            <button class="qty-btn">−</button>
+            <input type="number" value="2" min="1">
+            <button class="qty-btn">+</button>
+          </div>
+          <span class="item-total">$15.00</span>
+          <button class="remove-btn">✕</button>
+        </div>
+      </div>
+
+      <div class="cart-item">
+        <img src="../Picture/azure-shard.png" alt="Azure Shard" class="item-image">
+        <div class="item-details">
+          <h3>Azure Shard</h3>
+          <p class="item-sub">Mystic Accessory</p>
+          <p class="creator">Created by: Crystal Labs</p>
+          <p class="item-desc">A glowing crystal fragment said to amplify magical power.</p>
+        </div>
+        <div class="item-controls">
+          <span class="item-price">$3.25</span>
+          <div class="item-quantity">
+            <button class="qty-btn">−</button>
+            <input type="number" value="1" min="1">
+            <button class="qty-btn">+</button>
+          </div>
+          <span class="item-total">$3.25</span>
+          <button class="remove-btn">✕</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 💳 SUMMARY BOX -->
+    <footer class="cart-footer">
+      <div class="summary-box">
+        <h2>Order Summary</h2>
+        <div class="summary-line"><span>Subtotal:</span><span id="subtotal">$23.24</span></div>
+        <div class="summary-line"><span>Sales Tax (10%):</span><span id="tax">$2.32</span></div>
+        <hr>
+        <div class="summary-total"><span>Total:</span><span id="total">$25.56</span></div>
+        <button class="confirm-btn" onclick="goCheckout()">Confirm Order</button>
+      </div>
+    </footer>
+
+    <footer class="bottom-footer">
+      <p>© 2025 WeaponCart | Crafted for gamers worldwide.</p>
+    </footer>
+  </div>
+<script src="viewcart.js"></script>
+
+</body>
+</html>

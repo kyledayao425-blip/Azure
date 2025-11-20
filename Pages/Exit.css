@@ -1,0 +1,88 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0a0a0a, #000);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+/* MAIN CONTAINER */
+.exit-container {
+  width: 90%;
+  max-width: 700px;
+  background: rgba(20, 20, 20, 0.85);
+  backdrop-filter: blur(12px);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 0, 100, 0.25);
+  text-align: center;
+  overflow: hidden;
+  padding: 40px 20px;
+}
+
+/* HEADER */
+.exit-header h1 {
+  font-size: 2.5rem;
+  color: #ff004d;
+  margin-bottom: 10px;
+}
+
+.exit-header p {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 25px;
+}
+
+/* MAIN MESSAGE */
+.exit-main .message-box {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 30px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 15px rgba(255, 138, 0, 0.3);
+}
+
+.message-box h2 {
+  font-size: 1.8rem;
+  color: #00ffcc;
+  margin-bottom: 12px;
+}
+
+.message-box p {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.home-btn {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #ff004d, #ff8a00);
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ff8a00;
+}
+
+/* FOOTER */
+.exit-footer {
+  margin-top: 30px;
+  color: #888;
+  font-size: 0.9rem;
+}

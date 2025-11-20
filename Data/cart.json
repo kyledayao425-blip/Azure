@@ -1,0 +1,241 @@
+{
+  "hotGames": [
+    {
+      "id": "HG1",
+      "name": "Metal Eden",
+      "price": 49.99,
+      "image": "/Picture/metal eden.jpg"
+    },
+    {
+      "id": "HG2",
+      "name": "Dune",
+      "price": 39.99,
+      "image": "/Picture/dune.avif"
+    },
+    {
+      "id": "HG3",
+      "name": "Greenfall",
+      "price": 29.99,
+      "image": "/Picture/greenfall.jpg"
+    },
+    {
+      "id": "HG4",
+      "name": "Nostalgaia",
+      "price": 24.99,
+      "image": "/Picture/nostalgaia.jpg"
+    },
+    {
+      "id": "HG5",
+      "name": "Dying Light",
+      "price": 35.00,
+      "image": "/Picture/dying light.png"
+    }
+  ],
+
+  "dotaItems": [
+    {
+      "id": "DI1",
+      "name": "Dota 2 Treasure Immortal",
+      "price": 8.99,
+      "image": "/Picture/dota 2 treasure immortal.png"
+    },
+    {
+      "id": "DI2",
+      "name": "Dota 2 Treasure",
+      "price": 6.99,
+      "image": "/Picture/dota 2 treasure.jpg"
+    },
+    {
+      "id": "DI3",
+      "name": "Immortal Treasure",
+      "price": 7.99,
+      "image": "/Picture/immortal treasure.jpeg"
+    },
+    {
+      "id": "DI4",
+      "name": "Arcana Razor",
+      "price": 12.49,
+      "image": "/Picture/arcana razor.png"
+    }
+  ],
+
+  "recommended": [
+    {
+      "id": "RC1",
+      "name": "Winter Treasure 3",
+      "price": 21.11,
+      "image": "/Picture/recommended 1.png"
+    },
+    {
+      "id": "RC2",
+      "name": "Death Stranding",
+      "price": 49.99,
+      "image": "/Picture/death stranding.jpg"
+    },
+    {
+      "id": "RC3",
+      "name": "Little Nightmares 2",
+      "price": 34.99,
+      "image": "/Picture/little nightmares 2.jpg"
+    },
+    {
+      "id": "RC4",
+      "name": "Mace of Aeons",
+      "price": 89.99,
+      "image": "/Picture/mace of qeons.png"
+    },
+    {
+      "id": "RC5",
+      "name": "NBA 2K25",
+      "price": 39.99,
+      "image": "/Picture/nba.webp"
+    },
+    {
+      "id": "RC6",
+      "name": "Split Fiction",
+      "price": 25.99,
+      "image": "/Picture/Split fiction.webp"
+    },
+    {
+      "id": "RC7",
+      "name": "GreenSplash Vortex",
+      "price": 79.99,
+      "image": "/Picture/valorant.avif"
+    },
+    {
+      "id": "RC8",
+      "name": "Aspirant Pack",
+      "price": 89.99,
+      "image": "/Picture/aspirant.webp"
+    }
+  ],
+
+  "trendingGames": [
+    {
+      "id": "TG1",
+      "name": "Keeper the Adventure",
+      "price": 44.99,
+      "image": "/Items/Keeper.G.jpg"
+    },
+    {
+      "id": "TG2",
+      "name": "The Hallow World",
+      "price": 39.99,
+      "image": "/Items/123.jpg"
+    }
+  ],
+
+  "mostPlayed": [
+    {
+      "id": "MP1",
+      "name": "Farthest Frontier",
+      "price": 29.99,
+      "image": "/Items/FF.G.jpg"
+    },
+    {
+      "id": "MP2",
+      "name": "Skul in the Void",
+      "price": 27.99,
+      "image": "/Items/Skul.G.jpg"
+    },
+    {
+      "id": "MP3",
+      "name": "Voyagers Soul",
+      "price": 33.99,
+      "image": "/Items/VOYAGERS.G.jpg"
+    },
+    {
+      "id": "MP4",
+      "name": "DaceIT",
+      "price": 24.99,
+      "image": "/Items/DACEIT.G.jpg"
+    }
+  ],
+
+  "hotItems": [
+    {
+      "id": "HI1",
+      "name": "Immortal Treasure 3",
+      "price": 19.99,
+      "image": "/Items/imm tre 3x.jpg"
+    },
+    {
+      "id": "HI2",
+      "name": "Immortal Treasure 3 (2018)",
+      "price": 14.99,
+      "image": "/Items/imm tre 3 t8.jpg"
+    },
+    {
+      "id": "HI3",
+      "name": "Trove Carafe Immortal",
+      "price": 22.99,
+      "image": "/Items/trove carafe immortal.jpg"
+    },
+    {
+      "id": "HI4",
+      "name": "Eminence of Ristul",
+      "price": 29.99,
+      "image": "/Items/Eminence of Ristul.png"
+    }
+  ],
+
+  "newReleases": [
+    {
+      "id": "NR1",
+      "name": "No Man's Sky",
+      "price": 59.99,
+      "image": "/Items/NMS.jpg"
+    },
+    {
+      "id": "NR2",
+      "name": "Lumetal Adventure",
+      "price": 42.50,
+      "image": "/Items/Lumental.G.avif"
+    },
+    {
+      "id": "NR3",
+      "name": "Star Rupture",
+      "price": 38.75,
+      "image": "/Items/SP.G.jpg"
+    },
+    {
+      "id": "NR4",
+      "name": "Warframe",
+      "price": 54.99,
+      "image": "/Items/Warframe.G.jpg"
+    }
+  ],
+
+  "featuredWeapons": [
+    {
+      "id": "FW1",
+      "name": "Crown of Tears",
+      "price": 79.99,
+      "image": "/Items/crown to tears.webp"
+    },
+    {
+      "id": "FW2",
+      "name": "Hell Anathema",
+      "price": 69.99,
+      "image": "/Items/Hell Anathema.webp"
+    },
+    {
+      "id": "FW3",
+      "name": "Bleeding Nightmares",
+      "price": 84.99,
+      "image": "/Items/imm pa.png"
+    },
+    {
+      "id": "FW4",
+      "name": "Listing for Crimson",
+      "price": 73.99,
+      "image": "/Items/Listing for Crimson.png"
+    },
+    {
+      "id": "FW5",
+      "name": "Transversant Soul",
+      "price": 92.99,
+      "image": "/Items/Transversant Soul.png"
+    }
+  ]
+}
